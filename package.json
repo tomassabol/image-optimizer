@@ -1,0 +1,28 @@
+{
+  "name": "image-optimizer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "engines": {
+    "bun": ">=1.4.5"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "synth": "cdk synth"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1189.0",
+    "@beesolve/lambda-bun-runtime": "4.10405.1",
+    "aws-cdk-lib": "2.278.0",
+    "constructs": "10.4.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "8.10.165",
+    "@types/bun": "1.4.5",
+    "aws-cdk": "2.1150.0",
+    "typescript": "5.9.3"
+  }
+}
